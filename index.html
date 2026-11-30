@@ -209,7 +209,6 @@ const ORGS = {
   cvat: "CVAT",
   everworker: "Everworker",
   ohio: "OH.io",
-  personal: "Personal",
 };
 
 // One entry per project. access: [kind, label], kind = "auth" | "public" | "note"
@@ -282,20 +281,9 @@ const PROJECTS = [
     access: ["public", "Public"],
     repo: "https://github.com/OHdot-io/saporo-threat-intel",
   },
-
-  // Other
-  {
-    group: "Other",
-    name: "Foosball Matches",
-    desc: "Head-to-head match tracker for office foosball.",
-    url: "https://jon-oh-io.github.io/Foosball-Matches/",
-    org: "personal",
-    access: ["public", "Public"],
-    repo: "https://github.com/jon-oh-io/Foosball-Matches",
-  },
 ];
 
-const GROUP_ORDER = ["AE Insights", "Enablement", "Dashboards", "Other"];
+const GROUP_ORDER = ["AE Insights", "Enablement", "Dashboards"];
 
 const ICONS = {
   auth: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>',
