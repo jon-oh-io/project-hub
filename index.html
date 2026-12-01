@@ -201,7 +201,7 @@
 </div>
 
 <script>
-const UPDATED = "2026-11-25";
+const UPDATED = "2026-12-01";
 
 // Company key -> label. Colors live in CSS as .org-<key>.
 const ORGS = {
@@ -240,6 +240,24 @@ const PROJECTS = [
     org: "everworker",
     access: ["auth", "Vercel login"],
     repo: "https://github.com/OHdot-io/everworker-gtm-sdr-intel-dashboard",
+  },
+  {
+    group: "AE Insights",
+    name: "Unified AE Insights · CVAT (test)",
+    desc: "CVAT dashboard on the new shared AE Insights codebase: one repo and one pipeline for every portco. Test environment running alongside the current CVAT build.",
+    url: "https://ae-insights-cvat.vercel.app",
+    org: "cvat",
+    access: ["auth", "Email sign-in (@oh.io)"],
+    repo: "https://github.com/OHdot-io/ae-insights",
+  },
+  {
+    group: "AE Insights",
+    name: "Unified AE Insights · Saporo (test)",
+    desc: "Saporo dashboard on the new shared AE Insights codebase: one repo and one pipeline for every portco. Test environment running alongside the current Saporo build.",
+    url: "https://ae-insights-saporo.vercel.app",
+    org: "saporo",
+    access: ["auth", "Email sign-in (@oh.io)"],
+    repo: "https://github.com/OHdot-io/ae-insights",
   },
 
   // Enablement
